@@ -1,7 +1,11 @@
 {
-  "latest": "1.0.56",
+  "latest": "1.0.57",
   "latestDownloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Publish/releases/download/Parshenkov.Box-latest/Parshenkov.Box_Setup.exe",
   "versions": [
+    {
+      "version": "1.0.57",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Publish/releases/download/Parshenkov.Box-v1.0.57/Parshenkov.Box_Setup_1.0.57.exe"
+    },
     {
       "version": "1.0.56",
       "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Publish/releases/download/Parshenkov.Box-v1.0.56/Parshenkov.Box_Setup_1.0.56.exe"
